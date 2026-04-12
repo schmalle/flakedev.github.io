@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV — Markus "Flake" Schmall</title>
+    <meta name="description" content="CV of Markus Schmall — CISO, security researcher, and software engineer with 37+ years in information security.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .cv-entry { margin-bottom: 1.75rem; }
+        .cv-entry:last-child { margin-bottom: 0; }
+        .cv-role {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--navy-dark);
+            margin-bottom: 0.1rem;
+        }
+        .cv-role-sub {
+            font-size: 0.82rem;
+            color: var(--text);
+            margin-bottom: 0.1rem;
+        }
+        .cv-org {
+            font-size: 0.875rem;
+            color: var(--accent-dim);
+            font-weight: 500;
+            margin-bottom: 0.1rem;
+        }
+        .cv-period {
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.45rem;
+        }
+        .cv-scope {
+            font-size: 0.8rem;
+            color: var(--navy);
+            font-weight: 500;
+            margin-bottom: 0.4rem;
+        }
+        .cv-desc {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
+        }
+        .cv-desc ul {
+            margin: 0.4rem 0 0 1.25rem;
+            padding: 0;
+        }
+        .cv-desc li {
+            margin-bottom: 0.2rem;
+            font-size: 0.83rem;
+            line-height: 1.55;
+        }
+        .cv-section {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.25rem;
+        }
+        .cv-section-title {
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent-dim);
+            margin-bottom: 1.25rem;
+        }
+        .cv-divider {
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 1.5rem 0;
+        }
+        .cv-skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        .cv-skill-group h4 {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 0.35rem;
+        }
+        .cv-skill-group p {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            line-height: 1.55;
+        }
+        .cv-contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+            font-size: 0.85rem;
+        }
+        .cv-contact-row a {
+            color: var(--accent-dim);
+            text-decoration: none;
+        }
+        .cv-contact-row a:hover { text-decoration: underline; }
+        .cv-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            color: var(--text-secondary);
+        }
+        .cv-contact-item svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+        /* Executive summary highlight */
+        .cv-exec-summary {
+            background: var(--navy-dark);
+            color: var(--white);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.25rem;
+        }
+        .cv-exec-summary .cv-section-title {
+            color: rgba(255,255,255,0.5);
+        }
+        .cv-exec-summary p {
+            font-size: 0.9rem;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.9);
+        }
+        .cv-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1rem;
+            margin-top: 1.25rem;
+        }
+        .cv-stat {
+            text-align: center;
+        }
+        .cv-stat .num {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1;
+        }
+        .cv-stat .label {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: rgba(255,255,255,0.5);
+            margin-top: 0.25rem;
+        }
+        /* Timeline dot */
+        .cv-entry::before {
+            content: '';
+            display: none;
+        }
+        .cv-progression {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+            margin-top: 0.5rem;
+        }
+        .cv-progression .tag {
+            font-size: 0.7rem;
+        }
+        @media (max-width: 768px) {
+            .cv-stats { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<header class="topbar">
+    <a href="index.html" class="topbar-brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <polyline points="9 12 11 14 15 10"/>
+        </svg>
+        MARKUS "FLAKE" SCHMALL
+    </a>
+    <nav class="topbar-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="amiga.html">Amiga</a>
+        <a href="cv.html" class="active">CV</a>
+    </nav>
+</header>
+
+<div class="page-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <div class="sidebar-label">Pages</div>
+            <a href="index.html" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                Home
+            </a>
+            <a href="about.html" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a7.5 7.5 0 0 1 13 0"/></svg>
+                About Me
+            </a>
+            <a href="blog.html" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                Blog
+            </a>
+            <a href="amiga.html" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                Amiga
+            </a>
+            <a href="cv.html" class="sidebar-link active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                CV
+            </a>
+        </div>
+        <div class="sidebar-section">
+            <div class="sidebar-label">Jump to</div>
+            <a href="#summary" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a7.5 7.5 0 0 1 13 0"/></svg>
+                Summary
+            </a>
+            <a href="#experience" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                Experience
+            </a>
+            <a href="#skills-section" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                Skills
+            </a>
+            <a href="#projects-section" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Projects
+            </a>
+            <a href="#education" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                Education
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <div class="page-header">
+            <h1>Curriculum Vitae</h1>
+            <p>CISO-level security executive with deep technical roots — from writing Amiga antivirus engines to building enterprise security organizations.</p>
+        </div>
+
+        <!-- Contact -->
+        <div class="cv-section" id="contact-info">
+            <div class="cv-section-title">Contact</div>
+            <div class="cv-contact-row">
+                <div class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <a href="mailto:Markus@schmall.io">Markus@schmall.io</a>
+                </div>
+                <div class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    <a href="https://x.com/flakedev" target="_blank" rel="noopener">@flakedev</a>
+                </div>
+                <div class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    <a href="https://www.linkedin.com/in/dr-markus-schmall-58219898/?locale=en" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+                <div class="cv-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    <a href="https://github.com/schmalle" target="_blank" rel="noopener">github.com/schmalle</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Executive Summary -->
+        <div class="cv-exec-summary" id="summary">
+            <div class="cv-section-title">Executive Summary</div>
+            <p>Security leader with 37+ years of hands-on and executive experience spanning telecom, finance, manufacturing, software development, and antivirus industries. Track record of building and scaling security organizations from the ground up — from establishing SOCs and CERTs to designing enterprise security frameworks. Rare combination of deep technical expertise (started writing antivirus engines in 1987) and C-level leadership with budget responsibility exceeding &euro;15M and teams of up to 80 people. PhD in malicious code classification. Open-source contributor and builder of security management platforms.</p>
+            <div class="cv-stats">
+                <div class="cv-stat">
+                    <div class="num">37+</div>
+                    <div class="label">Years in Security</div>
+                </div>
+                <div class="cv-stat">
+                    <div class="num">80</div>
+                    <div class="label">People Led</div>
+                </div>
+
+                <div class="cv-stat">
+                    <div class="num">5</div>
+                    <div class="label">Industries</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="cv-section" id="experience">
+            <div class="cv-section-title">Professional Experience</div>
+
+            <!-- Covestro -->
+            <div class="cv-entry">
+                <div class="cv-role">Chief Information Security Officer</div>
+                <div class="cv-org">Covestro</div>
+                <div class="cv-period">Oct 2020 — Present &middot; Manufacturing / Chemicals</div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- Deutsche Börse -->
+            <div class="cv-entry">
+                <div class="cv-role">Chief Information Security Officer</div>
+                <div class="cv-org">Deutsche B&ouml;rse Group</div>
+                <div class="cv-period">Feb 2019 — Oct 2020 &middot; Finance / Capital Markets</div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- T-Systems International -->
+            <div class="cv-entry">
+                <div class="cv-role">Vice President Application Security &amp; Testing</div>
+                <div class="cv-org">T-Systems International</div>
+                <div class="cv-period">Jan 2017 — Feb 2019 &middot; Telecom / IT Services</div>
+                <div class="cv-scope">5 teams &middot; 71 people</div>
+                <div class="cv-desc">
+                    Led enterprise application security, pentesting, and security consulting for Deutsche Telekom's IT services arm.
+                    <ul>
+                        <li>Security of portals, office systems, enterprise applications (CRM, data warehouses)</li>
+                        <li>Led three pentesting teams: South (network), North (applications), Customer (external)</li>
+                        <li>Created pentesting strategy including Red Team operations</li>
+                        <li>Head of DTAG Bug Bounty program</li>
+                        <li>Head of DTAG Honeypot Project — built custom honeypots and web UIs (<a href="https://www.sicherheitstacho.eu" target="_blank" rel="noopener" style="color:var(--accent);">sicherheitstacho.eu</a>)</li>
+                        <li>Designed and built "PSA Portal" (3,000+ users) and "AGIS" task management for internal security/dev processes</li>
+                        <li>Established security guidelines with international alignment and rollout</li>
+                        <li>Designed security automation tools, risk management processes, and developer training</li>
+                        <li>DSL router anti-SPAM feature design (patent process)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- DTAG HQ 2014-2016 -->
+            <div class="cv-entry">
+                <div class="cv-role">Vice President Application Security &amp; Testing</div>
+                <div class="cv-org">Deutsche Telekom HQ</div>
+                <div class="cv-period">Jul 2014 — Dec 2016 &middot; Telecom</div>
+                <div class="cv-scope">4 teams &middot; 59 people &middot; Board area: data privacy, law &amp; compliance</div>
+                <div class="cv-desc">
+                    Same scope as T-Systems role, with additional responsibilities at the holding level.
+                    <ul>
+                        <li>Pentesting (South + North), portal and enterprise application security</li>
+                        <li>Continued Honeypot Project, Bug Bounty program, and Red Team operations</li>
+                        <li>Designed security processes for DBU Cloud and agile environments</li>
+                        <li>IT budget controlling for the entire board area</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- DTAG HQ 2009-2014 -->
+            <div class="cv-entry">
+                <div class="cv-role">Vice President Application Security</div>
+                <div class="cv-org">Deutsche Telekom HQ</div>
+                <div class="cv-period">Jul 2009 — Jun 2014 &middot; Telecom</div>
+                <div class="cv-scope">4 teams &middot; 28 people &middot; Board area: data privacy, law &amp; compliance</div>
+                <div class="cv-desc">
+                    <ul>
+                        <li>Portal, enterprise application, and office system security</li>
+                        <li>Abuse management lead (40,000+ customer contacts/month for infection notifications)</li>
+                        <li>Founded DTAG Honeypot Project and Bug Bounty program</li>
+                        <li>Created pentesting strategy with Red Team operations</li>
+                        <li>Built PSA Portal and AGIS task management from scratch</li>
+                        <li>Established international security guidelines and requirements</li>
+                        <li>Legal department consulting (IP data retention, court support)</li>
+                        <li>Designed DSL router anti-SPAM features</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- T-Online -->
+            <div class="cv-entry">
+                <div class="cv-role">Head of VoIP &amp; Product Security</div>
+                <div class="cv-role-sub">incl. Head of Communication Department (Dec 2007)</div>
+                <div class="cv-org">T-Online</div>
+                <div class="cv-period">Jul 2003 — Jun 2009 &middot; Telecom / ISP</div>
+                <div class="cv-scope">3 teams &middot; 19 people &middot; Progressive: Head of Product Security &amp; Abuse (Jul 2003, 11 people) → Head of VoIP &amp; Product Security (Dec 2005, 18 people) → incl. Communications (Dec 2007, 19 people)</div>
+                <div class="cv-desc">
+                    <ul>
+                        <li>Created and built the Product Security department from the ground up</li>
+                        <li>Technical lead for T-Online customer email platform — 10+ million users (SMTP/POP3/IMAP, PHP webmail)</li>
+                        <li>Technical product lead for VoIP platform and T-One handset (OpenSER, provisioning, billing, customer UI)</li>
+                        <li>Designed standard tools for security clearance of products</li>
+                        <li>VoIP (SIP) security research and test suite design</li>
+                        <li>Implemented caller identification system for misuse detection (Perl, PHP)</li>
+                        <li>Automation tools for Abuse department, network-based SPAM prevention</li>
+                        <li>Support of initial Android security evaluation</li>
+                        <li>Legal consulting including court support (IP data retention)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- T-Mobile -->
+            <div class="cv-entry">
+                <div class="cv-role">Expert Web Security</div>
+                <div class="cv-org">T-Mobile</div>
+                <div class="cv-period">Apr 2001 — Jun 2003 &middot; Telecom / Mobile</div>
+                <div class="cv-desc">
+                    <ul>
+                        <li>Security research on Java 2 Micro Edition (J2ME)</li>
+                        <li>Created security requirements for secure development — web servers, application servers, databases</li>
+                        <li>Designed the first T-Mobile CERT including communication platforms</li>
+                        <li>Penetration testing for web servers, application servers, and databases</li>
+                        <li>Designed and executed external security audits</li>
+                        <li>Evaluated security solutions (ISS SafeSuite, Siteprotector, Sanctum AppScan, Spidynamics Webinspect)</li>
+                        <li>Security QA methods for chip cards; chip-card-based alarming solution (Java prototype, project lead)</li>
+                        <li>Designed first T-Mobile WLAN offering including security aspects</li>
+                        <li>Created SLAs for security operations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- COIN/OAR -->
+            <div class="cv-entry">
+                <div class="cv-role">Manager Security</div>
+                <div class="cv-org">COIN/OAR Consulting</div>
+                <div class="cv-period">Oct 2000 — Apr 2001 &middot; Consulting / eCommerce</div>
+                <div class="cv-desc">
+                    <ul>
+                        <li>Application server research (WebLogic, WebSphere) and security architecture</li>
+                        <li>Client/server architecture design for eCommerce platform (J2EE, BEA WebLogic 6)</li>
+                        <li>Java EE development — workflow engine, CI/CVS/VCS structures</li>
+                        <li>Team lead for eCommerce runtime environment development</li>
+                        <li>Collaboration platform design with external developers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- Computer Associates -->
+            <div class="cv-entry">
+                <div class="cv-role">Antivirus Expert</div>
+                <div class="cv-org">Computer Associates</div>
+                <div class="cv-period">Sep 1998 — Oct 2000 &middot; Antivirus Industry</div>
+                <div class="cv-scope">Global — Cologne, New York, Tel Aviv, Melbourne</div>
+                <div class="cv-desc">
+                    Professional antivirus development at global scale — the direct continuation of the VirusWorkShop years.
+                    <ul>
+                        <li>Implementation of new detection routines for malicious code</li>
+                        <li>Design and implementation of macro virus heuristics</li>
+                        <li>Analysis of new malicious code samples</li>
+                        <li>Crypto analysis and research on new file formats / parsing logic</li>
+                        <li>Research on WAP 1.1 security</li>
+                        <li>Common coding and design work for file system drivers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!-- Amiga / Scene era -->
+            <div class="cv-entry">
+                <div class="cv-role">Independent Developer — Amiga Demoscene</div>
+                <div class="cv-org">Time of Perfects → The Special Brothers → Mystic → D-Tect → TRSi</div>
+                <div class="cv-period">1987 — 1998 &middot; Where it all began</div>
+                <div class="cv-desc">
+                    Developed <a href="amiga.html" style="color:var(--accent);">VirusWorkShop</a>, one of the most comprehensive Amiga antivirus tools (310+ virus detections, heuristic scanning). Also created Saddam Viruskiller, Pointerclearer, VectorChecker, DosTouch, Bootutilitie, and various cracktros and demos. 31 productions archived on <a href="https://demozoo.org/sceners/8645/" target="_blank" rel="noopener" style="color:var(--accent);">Demozoo</a>.
+                </div>
+            </div>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="cv-section" id="skills-section">
+            <div class="cv-section-title">Technical Skills</div>
+            <div class="cv-skills-grid">
+                <div class="cv-skill-group">
+                    <h4>Languages</h4>
+                    <p>Kotlin, Java, Python, Go, JavaScript/TypeScript, Perl, PHP, 68k Assembly</p>
+                </div>
+                <div class="cv-skill-group">
+                    <h4>Frameworks</h4>
+                    <p>Micronaut, Astro, React, Spring Boot, J2EE/Jakarta EE</p>
+                </div>
+                <div class="cv-skill-group">
+                    <h4>Security — Offensive</h4>
+                    <p>Penetration Testing, Red Teaming, Bug Bounty, Vulnerability Analysis, Exploit Research, Honeypots</p>
+                </div>
+                <div class="cv-skill-group">
+                    <h4>Security — Defensive</h4>
+                    <p>SOC/CERT, EDR, SIEM, IAM/PAM, Incident Response, Threat Intelligence, OT Security</p>
+                </div>
+                <div class="cv-skill-group">
+                    <h4>Security — Governance</h4>
+                    <p>ISO 27001, NIST, OWASP, Risk Management, Compliance, M&amp;A Security, Framework Design</p>
+                </div>
+                <div class="cv-skill-group">
+                    <h4>Infrastructure</h4>
+                    <p>AWS, Docker, Linux, CI/CD, PostgreSQL, SMTP/IMAP, VoIP/SIP, REST APIs</p>
+                </div>
+                <div class="cv-skill-group">
+                    <h4>Malware Analysis</h4>
+                    <p>Heuristic Detection, Macro Virus Analysis, File Format Parsing, Crypto Analysis, AV Engine Development</p>
+                </div>
+                <div class="cv-skill-group">
+                    <h4>Leadership</h4>
+                    <p>Budget &euro;15M+, Teams up to 80, MSSP Management, International Rollouts, Patent Processes</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Projects -->
+        <div class="cv-section" id="projects-section">
+            <div class="cv-section-title">Key Projects &amp; Open Source</div>
+
+            <div class="cv-entry">
+                <div class="cv-role">SecMan — Security Management Platform</div>
+                <div class="cv-period">Kotlin / Micronaut / Astro / React &middot; <a href="https://github.com/schmalle/secman" target="_blank" rel="noopener" style="color:var(--accent-dim);text-decoration:none;">GitHub</a></div>
+                <div class="cv-desc">Full-stack platform for security requirement management, vulnerability tracking, risk assessment, and compliance. 61 REST controllers, 90 business services, multi-tenant workgroup support, OAuth2/OIDC, passkeys, and MCP integration for AI assistants. AGPL v3.</div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <div class="cv-entry">
+                <div class="cv-role">Sicherheitstacho / DTAG Honeypot Project</div>
+                <div class="cv-period">Deutsche Telekom &middot; <a href="https://www.sicherheitstacho.eu" target="_blank" rel="noopener" style="color:var(--accent-dim);text-decoration:none;">sicherheitstacho.eu</a></div>
+                <div class="cv-desc">Founded and led the Deutsche Telekom honeypot initiative — development of custom honeypots and threat intelligence visualization, serving as a public-facing security dashboard for the telecom sector.</div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <div class="cv-entry">
+                <div class="cv-role">VirusWorkShop — Amiga Antivirus Engine</div>
+                <div class="cv-period">1987–1998 &middot; <a href="amiga.html" style="color:var(--accent-dim);text-decoration:none;">Full history</a></div>
+                <div class="cv-desc">One of the most comprehensive antivirus tools for classic Amiga systems. 310+ virus detections, heuristic scanning engine that directly informed the PhD thesis on malicious code classification. <a href="https://demozoo.org/sceners/8645/" target="_blank" rel="noopener" style="color:var(--accent);">31 productions on Demozoo</a>.</div>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="cv-section" id="education">
+            <div class="cv-section-title">Education</div>
+
+            <div class="cv-entry">
+                <div class="cv-role">Dr. rer. nat. (PhD) — Computer Science</div>
+                <div class="cv-org">University of Hamburg — Virus Test Center</div>
+                <div class="cv-period">Defended 2002 &middot; Supervisor: Prof. Dr. Klaus Brunnstein</div>
+                <div class="cv-desc">Thesis: <em>"Classification and identification of malicious code based on heuristic techniques utilizing Meta languages."</em> Introduced the MetaMS meta language for describing malicious functionality in programs, building on heuristic techniques developed for VirusWorkShop. <a href="https://ediss.sub.uni-hamburg.de/handle/ediss/351" target="_blank" rel="noopener" style="color:var(--accent);">Repository</a> · <a href="https://ediss.sub.uni-hamburg.de/bitstream/ediss/351/1/dissertation.pdf" target="_blank" rel="noopener" style="color:var(--accent);">PDF</a></div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <div class="cv-entry">
+                <div class="cv-role">Diploma in Computer Sciences</div>
+                <div class="cv-org">University of Hildesheim</div>
+                <div class="cv-period">1998</div>
+                <div class="cv-desc">Thesis: <em>"Heuristic virus detection"</em></div>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <span>&copy; 2026 Markus "Flake" Schmall</span>
+    <a href="https://github.com/schmalle/secman" target="_blank" rel="noopener">SecMan on GitHub</a>
+</footer>
+
+</body>
+</html>
