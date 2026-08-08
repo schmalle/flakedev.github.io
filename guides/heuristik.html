@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heuristic Scanner Module — Markus "Flake" Schmall</title>
+    <meta name="description" content="Documentation of the heuristic scanning module — the technique that later became the subject of my doctoral dissertation.">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="../index.html" class="topbar-brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <polyline points="9 12 11 14 15 10"/>
+        </svg>
+        MARKUS "FLAKE" SCHMALL
+    </a>
+    <nav class="topbar-nav">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../amiga.html" class="active">Amiga</a>
+        <a href="../cv.html">CV</a>
+    </nav>
+</header>
+
+<div class="page-wrapper">
+
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <div class="sidebar-label">Documentation</div>
+            <a href="index.html" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                All Guides
+            </a>
+            <a href="virusworkshop.html" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                VirusWorkshop Manual
+            </a>
+            <a href="vw-viruses.html" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                Virus Encyclopedia
+            </a>
+            <a href="heuristik.html" class="sidebar-link active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                Heuristic Scanner
+            </a>
+        </div>
+        <div class="sidebar-section">
+            <div class="sidebar-label">Downloads</div>
+            <a href="../trsivw69.lha" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                VirusWorkShop 6.9
+            </a>
+            <a href="../trsivw68.lha" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                VirusWorkShop 6.8
+            </a>
+        </div>
+        <div class="sidebar-section">
+            <div class="sidebar-label">Related</div>
+            <a href="../Dissertation.Schmall.pdf" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                Dissertation (PDF)
+            </a>
+        </div>
+        <div class="sidebar-section">
+            <div class="sidebar-label">Back</div>
+            <a href="../amiga.html" class="sidebar-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                Amiga Page
+            </a>
+        </div>
+    </aside>
+
+    <main class="main guide-main">
+        <span id="top"></span>
+        <div class="page-header">
+            <h1>Heuristic Scanner Module</h1>
+            <p>Documentation of the heuristic scanning module — the technique that later became the subject of my doctoral dissertation.</p>
+            <p class="guide-origin">Converted from the original AmigaGuide document <code>Heuristik.Guide</code> &middot; <a href="../Documents/Heuristik.Guide">download the original</a></p>
+        </div>
+        <div class="section"><div class="section-title">Contents — 7 nodes</div></div>
+        <div class="guide-index"><a class="guide-idx-item" href="#main">Heuristik Module for VirusWorkshop - Written by Markus `Flake/TRSI` Schmall</a><a class="guide-idx-item" href="#author">Author - Who am I ?</a><a class="guide-idx-item" href="#comtact">Contact adresses</a><a class="guide-idx-item" href="#greets">- Special comments and greetings -</a><a class="guide-idx-item" href="#install">Installation of the heuristik scanner module</a><a class="guide-idx-item" href="#introduction">What is it for a new option/module ?</a><a class="guide-idx-item" href="#heuristics">What does heuristic exactly mean ?</a></div>
+        <div class="guide-nodes">
+        <section class="guide-node" id="main">
+            <h2>Heuristik Module for VirusWorkshop - Written by Markus `Flake/TRSI` Schmall</h2>
+            <pre class="guide-text">         Heuristik Scanner Module for VirusWorkshop 5.7 and coming versions
+
+
+
+                                 <a href="#introduction">Introduction</a>
+                                 <a href="virusworkshop.html#install">Installation</a>
+                                 Heuristics ?
+
+
+
+                                 <a href="#author">Who did it ?</a>
+                               <a href="#comtact">Where to reach ?</a>
+
+
+
+                                   History
+                               Special hellos</pre>
+            <a class="guide-top" href="#top">&uarr; back to top</a>
+        </section>
+        <section class="guide-node" id="author">
+            <h2>Author - Who am I ?</h2>
+            <pre class="guide-text">My name is Markus Schmall and I am since 5 years programming this lovely
+machince called AMIGA. I have  started with some so called  demonstrations,
+since I  got first  infected with the Lamer Exterminator Bootblockvirus. I
+started coding  my my own viruskiller, better known as VirusWorkshop.
+
+I am  currently studying at  the university in  Hildesheim , located near
+Hannover/West Germany.</pre>
+            <a class="guide-top" href="#top">&uarr; back to top</a>
+        </section>
+        <section class="guide-node" id="comtact">
+            <h2>Contact adresses</h2>
+            <pre class="guide-text"> If you want to contact me, then please try the following:
+
+ Snailmail:
+
+ Flake Productions
+ Markus Schmall
+ von Graevemeyerweg 25
+ 30539 Hannover
+
+ Email:
+
+ flake@trsi.de
+
+ Voice:
+
+ +49/(0)177/2829402
+
+ (between 19.00 and 20.00 o`clock)</pre>
+            <a class="guide-top" href="#top">&uarr; back to top</a>
+        </section>
+        <section class="guide-node" id="greets">
+            <h2>- Special comments and greetings -</h2>
+            <pre class="guide-text"> Special thanks have to go to:
+
+
+Vesselin Bontchev for a couple of tips concerning the
+                  heuristic and the way it`s done.
+                  Good luck at Frisk`s place.
+
+Sönke Freitag     for tips concerning the code-
+                  emulation and for all his AV work
+
+Martin Berndt     for the keyfile protection and a
+                  lot of tips/hints
+
+Olaf Barthel      for his help at operating system
+                  questions</pre>
+            <a class="guide-top" href="#top">&uarr; back to top</a>
+        </section>
+        <section class="guide-node" id="install">
+            <h2>Installation of the heuristik scanner module</h2>
+            <pre class="guide-text"><b>How to install the heuristik module ?</b>
+
+In the now spread VirusWorkshop versions (5.x), the heuristik scanner will be
+a part of the mainprogramm. To ensure a better update possibility only for
+this module, I will implent a alone standing binary block, which has to be
+copied in the actual programmdirectory or in the &quot;VW:&quot; assign.
+
+As said, this is just future.</pre>
+            <a class="guide-top" href="#top">&uarr; back to top</a>
+        </section>
+        <section class="guide-node" id="introduction">
+            <h2>What is it for a new option/module ?</h2>
+            <pre class="guide-text"> This is just an additional tool for freaky users. It offers you the
+ possibility to search for dangerous structures and stuff like that. It can
+ cause a lot of FALSE positives, but it`s (as said) a tool for the more
+ advanced users.</pre>
+            <a class="guide-top" href="#top">&uarr; back to top</a>
+        </section>
+        <section class="guide-node" id="heuristics">
+            <h2>What does heuristic exactly mean ?</h2>
+            <pre class="guide-text"> Heuristic is a word, which is nowadays on the PC very popular and every
+ better viruskiller offers you this possibility. Due to my contacts to some
+ PC antivirus people and to the Virus Test Center in Hamburg, I came to the
+ conclusion to implent such a scanner on AMIGA. Heuristic scanners search for
+ dangerous filestructures and commands and give the user a warning. Such
+ filestructures can e.g. appear in a lot of software
+
+ e.g. all packers look for special hunkstructures (ProPack etc.)
+ a lot of non crypted antivirus software can contain such commands</pre>
+            <a class="guide-top" href="#top">&uarr; back to top</a>
+        </section>
+        </div>
+
+    </main>
+</div>
+
+<footer class="footer">
+    <span>&copy; 2026 Markus "Flake" Schmall</span>
+    <a href="https://github.com/schmalle/secman" target="_blank" rel="noopener">SecMan on GitHub</a>
+</footer>
+
+</body>
+</html>

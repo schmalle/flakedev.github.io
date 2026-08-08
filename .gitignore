@@ -3,3 +3,6 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+/Documents
+tools/build_guides.py
+tools/__pycache__/guide2html.cpython-310.pyc
